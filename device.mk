@@ -27,6 +27,7 @@ PRODUCT_PACKAGES += \
     LineageApertureAppDevice \
     LineageSystemUIDevice \
     SystemUIResDevice \
+    TurboPowerOverlay \
     WifiResDevice
 
 # Audio
