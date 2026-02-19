@@ -238,8 +238,8 @@ product/priv-app/HotwordEnrollmentXGoogleHEXAGON/HotwordEnrollmentXGoogleHEXAGON
 system_ext/etc/permissions/com.android.hotwordenrollment.common.util.xml
 system_ext/framework/com.android.hotwordenrollment.common.util.jar
 
-
-product/app/MotCamera3AI/MotCamera3AI.apk;PRESIGNED
+# MotCamera3
+product/app/MotCamera3AI/MotCamera3AI.apk;OVERRIDES=Camera2,Aperture;PRESIGNED
 product/etc/permissions/com.motorola.camera3.xml
 product/etc/permissions/deviceowner-configuration-com.motorola.camera3.xml
 product/etc/permissions/privapp-permissions-com.motorola.camera3.xml
@@ -261,7 +261,6 @@ product/etc/permissions/com.motorola.camera3.content.ai.xml:vendor/etc/permissio
 product/etc/permissions/com.motorola.camera3.rhodep.xml:vendor/etc/permissions/com.motorola.camera3.rhodec.xml
 product/etc/permissions/com.motorola.camera3.lens.xml:vendor/etc/permissions/com.motorola.camera3.lens.xml
 product/etc/permissions/com.motorola.moto-uirefresh.xml
-
 # NFC - configs
 vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-sec-vendor.conf
